@@ -92,7 +92,7 @@ function createAlbumCard(album) {
 }
 
 // Search functionality
-function searchAlbums() {
+function searchAlbumsBROKEN() {
     const searchTerm = searchInput.value.toLowerCase().trim();
     const selectedGenre = genreFilter.value;
 
